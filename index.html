@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>Naprawa traktorków i kosiarek Jasło - serwis, silniki, skrzynie | Naprawa Traktorków</title>
+<meta name="description" content="Naprawa traktorków ogrodowych i kosiarek w Jaśle: silniki, skrzynie manualne i hydrostatyczne, kosiska. Odbiór sprzętu od klienta do 70 km od Jasła. Tel. 503 198 307.">
+<meta name="theme-color" content="#17191D">
+<link rel="icon" href="ikona-48.png" sizes="48x48" type="image/png">
+<link rel="icon" href="ikona-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/archivo-rdzen.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" type="image/webp" media="(max-aspect-ratio: 1/1)" imagesrcset="img/hero-m-600.webp 600w, img/hero-m-900.webp 900w, img/hero-m-1152.webp 1152w" imagesizes="75svh" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" media="(min-aspect-ratio: 1.0001/1)" imagesrcset="img/hero-1024.webp 1024w, img/hero-1600.webp 1600w, img/hero-2048.webp 2048w" imagesizes="100vw" fetchpriority="high">
+<style>
+@font-face{font-family:"Archivo";font-style:normal;font-weight:400 800;font-stretch:75% 100%;font-display:swap;src:url(fonts/archivo-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00F3,U+2013,U+2018-2019,U+201C-201E,U+2022,U+2026}
+@font-face{font-family:"Archivo";font-style:normal;font-weight:400 800;font-stretch:75% 100%;font-display:swap;src:url(fonts/archivo-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+:root{--karmin:#DC1D48;--karmin-2:#B8143A;--zolty:#F3E600;--grafit:#17191D;--grafit-2:#23262C;--tekst:#1B1E23;--szary:#5B626C;--tlo:#F1F3F5;--linia:#DDE1E6;--max:1240px;--kresk:repeating-linear-gradient(-55deg,var(--karmin) 0 3px,transparent 3px 9px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:72px}
+body{margin:0;font-family:"Archivo",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--tekst);background:#fff;line-height:1.6;font-size:17px;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+h1,h2,h3{margin:0;line-height:1.05;font-stretch:78%;font-weight:800;letter-spacing:-.01em}
+h2{font-size:clamp(34px,4.6vw,58px)}
+h2::after{content:"";display:block;width:64px;height:9px;margin-top:18px;background:var(--kresk)}
+h3{font-size:clamp(24px,2.2vw,28px)}
+.lead{font-size:clamp(17px,1.5vw,19px);color:var(--szary);max-width:62ch;margin:20px 0 0}
+section{padding:clamp(64px,8vw,112px) 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:4px;font:inherit;font-weight:700;font-size:17px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .15s}
+.btn:active{transform:translateY(1px)}
+.btn-zolty{background:var(--zolty);color:var(--grafit)}
+.btn-zolty:hover{background:#FFF23A}
+.btn-jasny{color:#fff;border-color:rgba(255,255,255,.7);background:rgba(23,25,29,.25)}
+.btn-jasny:hover{background:#fff;color:var(--grafit)}
+.btn-karmin{background:var(--karmin);color:#fff}
+.btn-karmin:hover{background:var(--karmin-2)}
+.tel-znak{width:20px;height:20px;flex:none}
+
+/* naglowek */
+.top{position:fixed;inset:0 0 auto;z-index:50;transition:background .25s,box-shadow .25s}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px}
+.top.jasny{background:#fff;box-shadow:0 1px 0 var(--linia)}
+.marka{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
+.top.jasny .marka{color:var(--grafit)}
+.marka img{width:48px;height:48px;border-radius:50%;background:#fff;padding:2px}
+.marka b{display:block;font-size:21px;font-stretch:78%;font-weight:800;line-height:1}
+.marka span{display:block;font-size:13px;opacity:.8;margin-top:3px}
+.menu{display:flex;align-items:center;gap:28px}
+.menu a{text-decoration:none;color:#fff;font-weight:600;font-size:16px}
+.top.jasny .menu a{color:var(--grafit)}
+.menu a:not(.btn):hover{color:var(--zolty)}
+.top.jasny .menu a:not(.btn):hover{color:var(--karmin)}
+.menu .btn{min-height:44px;padding:0 18px;font-size:16px}
+.top .menu .btn-zolty{color:var(--grafit)}
+.burger{display:none;width:48px;height:48px;border:0;background:transparent;color:#fff;cursor:pointer;padding:12px}
+.top.jasny .burger{color:var(--grafit)}
+.burger span{display:block;height:2px;background:currentColor;margin:5px 0;transition:transform .2s,opacity .2s}
+.top.otwarte .burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.top.otwarte .burger span:nth-child(2){opacity:0}
+.top.otwarte .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* pierwszy ekran */
+.hero{position:relative;min-height:100svh;padding:0;display:flex;align-items:flex-end;color:#fff;background:var(--grafit);overflow:hidden}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%}
+.hero picture img{object-fit:cover;object-position:30% 60%}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(15,16,19,.82) 0%,rgba(15,16,19,.55) 42%,rgba(15,16,19,.05) 75%),linear-gradient(0deg,rgba(15,16,19,.7) 0%,rgba(15,16,19,0) 45%)}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:12px;z-index:2;background:var(--kresk);background-color:var(--grafit)}
+.hero .wrap{position:relative;z-index:3;width:100%;padding-top:110px;padding-bottom:clamp(56px,8vh,96px)}
+.hero h1{font-size:clamp(38px,6.4vw,84px);max-width:13ch}
+.hero .haslo{display:inline-block;margin:18px 0 0;font-size:clamp(22px,2.4vw,30px);font-weight:800;font-stretch:78%;color:var(--zolty)}
+.hero p.opis{margin:14px 0 0;max-width:48ch;font-size:clamp(17px,1.5vw,19px);color:rgba(255,255,255,.9)}
+.hero .akcje{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+
+/* oferta */
+.oferta-siatka{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:48px}
+.usluga{display:flex;flex-direction:column}
+.usluga .fot{position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:4px;background:var(--tlo)}
+.usluga .fot img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.usluga:hover .fot img{transform:scale(1.03)}
+.usluga .fot::after{content:"";position:absolute;left:0;bottom:0;width:72px;height:9px;background:var(--kresk);background-color:#fff}
+.usluga h3{margin-top:20px}
+.usluga p{margin:10px 0 0;color:var(--szary)}
+.marki{margin-top:12px !important;font-size:15px;color:var(--tekst) !important}
+.marki b{font-weight:700}
+
+/* odbior */
+.odbior{background:var(--tlo)}
+.odbior .wrap{display:grid;grid-template-columns:minmax(0,640px) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.odbior figure{margin:0}
+.odbior figure img{border-radius:4px;width:100%}
+.powiaty{margin:22px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.powiaty li{padding:6px 12px;border:1px solid var(--linia);background:#fff;border-radius:3px;font-size:15px;font-weight:600}
+.odbior .btn{margin-top:28px}
+
+/* jak pracujemy */
+.jak{position:relative;background:var(--grafit);color:#fff;overflow:hidden}
+.jak .obrecz{position:absolute;width:min(720px,90vw);aspect-ratio:1;right:max(-260px,-20vw);top:50%;transform:translateY(-50%);border-radius:50%;border:clamp(18px,2.4vw,30px) solid var(--zolty);opacity:.95;pointer-events:none}
+.jak .obrecz::after{content:"";position:absolute;inset:18%;border-radius:50%;border:2px dashed rgba(243,230,0,.35)}
+.jak .wrap{position:relative;z-index:1}
+.jak .lead{color:rgba(255,255,255,.82)}
+.jak-kol{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px);margin-top:44px;max-width:900px}
+.jak-kol h3{font-size:24px;color:var(--zolty)}
+.jak-kol p{margin:12px 0 0;color:rgba(255,255,255,.85)}
+.dlaczego{list-style:none;margin:14px 0 0;padding:0}
+.dlaczego li{position:relative;padding:0 0 14px 34px;color:rgba(255,255,255,.9)}
+.dlaczego li::before{content:"";position:absolute;left:0;top:.45em;width:20px;height:9px;background:repeating-linear-gradient(-55deg,var(--zolty) 0 3px,transparent 3px 8px)}
+
+/* serwisanci */
+.zespol{display:grid;grid-template-columns:repeat(3,250px);justify-content:start;gap:40px;margin-top:48px}
+.osoba img{width:250px;height:312px;object-fit:cover;border-radius:4px;background:var(--tlo)}
+.osoba h3{margin-top:16px;font-size:26px}
+.osoba p{margin:4px 0 0;color:var(--szary)}
+.osoba p b{color:var(--tekst);font-weight:600}
+
+/* galeria */
+.galeria{background:var(--tlo)}
+.gal-gora{display:flex;align-items:flex-end;justify-content:space-between;gap:24px}
+.strzalki{display:flex;gap:10px}
+.strzalki button{width:52px;height:52px;border-radius:4px;border:2px solid var(--grafit);background:#fff;color:var(--grafit);cursor:pointer;font:700 22px/1 system-ui,sans-serif}
+.strzalki button:hover{background:var(--grafit);color:#fff}
+.tasma{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:40px;--gut:max(24px,calc((100vw - var(--max))/2 + 24px));padding:0 var(--gut) 12px;scroll-padding-inline:var(--gut);scrollbar-width:none;cursor:grab;-webkit-overflow-scrolling:touch}
+.tasma::-webkit-scrollbar{display:none}
+.tasma.ciagnie{cursor:grabbing;scroll-snap-type:none}
+.tasma figure{flex:0 0 min(78vw,560px);margin:0;scroll-snap-align:start;aspect-ratio:4/3;border-radius:4px;overflow:hidden;background:#dde1e6}
+.tasma img{width:100%;height:100%;object-fit:cover;user-select:none;-webkit-user-drag:none;pointer-events:none}
+
+/* kontakt */
+.kontakt .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,88px);align-items:start}
+.dane{margin:32px 0 0;display:grid;gap:20px}
+.dane div{border-top:1px solid var(--linia);padding-top:14px}
+.dane dt{font-size:14px;color:var(--szary);font-weight:600}
+.dane dd{margin:4px 0 0;font-size:19px;font-weight:600}
+.dane dd a{text-decoration:none}
+.dane dd a:hover{color:var(--karmin)}
+.dane .duzy{font-size:clamp(28px,3vw,36px);font-stretch:78%;font-weight:800}
+.mapa{margin-top:28px;aspect-ratio:16/10;border-radius:4px;overflow:hidden;background:var(--tlo);display:flex;align-items:center;justify-content:center;color:var(--szary);font-size:15px}
+.mapa iframe{width:100%;height:100%;border:0}
+form{background:var(--tlo);padding:clamp(24px,3vw,40px);border-radius:4px;position:relative}
+form::before{content:"";position:absolute;left:0;top:0;width:96px;height:9px;background:var(--kresk);background-color:#fff}
+form h3{font-size:30px}
+form p.info{margin:8px 0 22px;color:var(--szary);font-size:16px}
+label{display:block;font-weight:600;font-size:15px;margin:0 0 6px}
+.pole{margin-bottom:18px}
+input,textarea{width:100%;font:inherit;font-size:17px;padding:13px 14px;border:1px solid #C9CED5;border-radius:4px;background:#fff;color:var(--tekst)}
+input:focus,textarea:focus{outline:2px solid var(--karmin);outline-offset:0;border-color:var(--karmin)}
+input[type=file]{padding:10px;font-size:15px}
+textarea{min-height:120px;resize:vertical}
+form .btn{width:100%}
+.komunikat{margin:14px 0 0;font-size:15px;color:var(--szary)}
+
+/* stopka */
+.stopka{background:var(--tlo);border-top:1px solid var(--linia);padding:40px 0 28px;font-size:15px;color:#4A5059}
+.stopka .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
+.stopka b{color:var(--grafit)}
+.stopka a{text-decoration:none}
+.stopka a:hover{color:var(--karmin)}
+.stopka p{margin:0 0 6px}
+.stopka .dol{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid var(--linia);padding-top:20px;margin-top:8px}
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
+
+@media (max-width:1100px){
+  .oferta-siatka{grid-template-columns:repeat(2,1fr)}
+  .menu{gap:20px}
+}
+@media (max-width:940px){
+  .burger{display:block}
+  .menu{position:fixed;inset:72px 0 auto;flex-direction:column;align-items:stretch;gap:0;background:#fff;padding:8px 24px 24px;box-shadow:0 12px 24px rgba(0,0,0,.12);display:none}
+  .top.otwarte{background:#fff}
+  .top.otwarte .marka,.top.otwarte .burger{color:var(--grafit)}
+  .top.otwarte .menu{display:flex}
+  .menu a{color:var(--grafit) !important;padding:14px 0;border-bottom:1px solid var(--linia);font-size:18px}
+  .menu .btn{margin-top:16px;border-bottom:0;min-height:54px}
+  .odbior .wrap,.kontakt .wrap{grid-template-columns:1fr}
+  .zespol{grid-template-columns:repeat(auto-fill,minmax(200px,250px))}
+  .jak-kol{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  .wrap{padding:0 18px}
+  .top .wrap{height:64px}
+  html{scroll-padding-top:64px}
+  .menu{inset:64px 0 auto}
+  .marka img{width:42px;height:42px}
+  .marka b{font-size:19px}
+  .hero picture img{object-position:40% 50%}
+  .hero::before{background:linear-gradient(0deg,rgba(15,16,19,.9) 0%,rgba(15,16,19,.72) 45%,rgba(15,16,19,.15) 80%)}
+  .hero .wrap{padding-top:88px;padding-bottom:40px}
+  .hero h1{font-size:clamp(34px,10vw,42px)}
+  .hero .haslo{margin-top:12px;font-size:22px}
+  .hero p.opis{font-size:16px;margin-top:10px}
+  .hero .akcje{flex-direction:column;margin-top:24px;gap:10px}
+  .hero .akcje .btn{width:100%;min-height:52px}
+  .oferta-siatka{grid-template-columns:1fr;gap:36px}
+  .zespol{grid-template-columns:repeat(3,1fr);gap:12px;margin-top:36px}
+  .osoba img{width:100%;height:auto;aspect-ratio:250/312}
+  .osoba h3{font-size:19px;margin-top:10px}
+  .osoba p{font-size:13px;line-height:1.35}
+  .jak{padding-bottom:calc(64px + 30vw)}
+  .jak .obrecz{width:78vw;top:auto;bottom:-40vw;right:-30vw;transform:none}
+  .gal-gora .strzalki{display:none}
+  .tasma{--gut:18px;gap:12px}
+  .stopka .wrap{grid-template-columns:1fr 1fr}
+  .stopka .wrap>div:first-child{grid-column:1/-1}
+}
+@media (max-height:700px) and (max-width:600px){
+  .hero .wrap{padding-top:76px;padding-bottom:28px}
+  .hero h1{font-size:32px}
+  .hero .akcje{margin-top:24px}
+}
+</style>
+</head>
+<body>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="marka" href="#" aria-label="Naprawa Traktorków - strona główna">
+      <img src="img/logo-96.webp" width="48" height="48" alt="Logo Naprawa Traktorków">
+      <span><b>Naprawa Traktorków</b><span>Jasło i okolice</span></span>
+    </a>
+    <nav class="menu" id="menu" aria-label="Menu główne">
+      <a href="#oferta">Oferta</a>
+      <a href="#odbior">Odbiór sprzętu</a>
+      <a href="#jak">Jak pracujemy</a>
+      <a href="#serwisanci">Serwisanci</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#kontakt">Kontakt</a>
+      <a class="btn btn-zolty" href="tel:+48503198307">503 198 307</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Otwórz menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero" aria-label="Naprawa traktorków w Jaśle">
+  <picture>
+    <source media="(max-aspect-ratio: 1/1)" type="image/webp" srcset="img/hero-m-600.webp 600w, img/hero-m-900.webp 900w, img/hero-m-1152.webp 1152w" sizes="75svh">
+    <img src="img/hero-1600.webp" srcset="img/hero-1024.webp 1024w, img/hero-1600.webp 1600w, img/hero-2048.webp 2048w" sizes="100vw" width="2048" height="1536" alt="Czerwony traktorek ogrodowy z podniesioną maską w trakcie serwisu" fetchpriority="high" decoding="async">
+  </picture>
+  <div class="wrap">
+    <h1>Naprawa traktorków i kosiarek w Jaśle</h1>
+    <span class="haslo">Naprawimy każdy sprzęt.</span>
+    <p class="opis">Silniki, skrzynie manualne i hydrostatyczne, kosiska. Sprzęt odbieramy od klienta w promieniu 70 km od Jasła.</p>
+    <div class="akcje">
+      <a class="btn btn-zolty" href="tel:+48503198307"><svg class="tel-znak" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>Zadzwoń: 503 198 307</a>
+      <a class="btn btn-jasny" href="#kontakt">Umów termin naprawy</a>
+    </div>
+  </div>
+</section>
+
+<section id="oferta">
+  <div class="wrap">
+    <h2>Co naprawiamy</h2>
+    <p class="lead">Traktorki ogrodowe i kosiarki wszystkich marek dostępnych na rynku. Zajmujemy się tylko tym, od 10 lat.</p>
+    <div class="oferta-siatka">
+      <article class="usluga">
+        <div class="fot"><img src="img/g5-600.webp" srcset="img/g5-600.webp 600w, img/g5-1200.webp 1200w" sizes="(max-width:600px) 92vw, (max-width:1100px) 45vw, 290px" width="600" height="450" loading="lazy" alt="Czerwony traktorek ogrodowy z koszem"></div>
+        <h3>Serwis pogwarancyjny</h3>
+        <p>Przeglądy, regulacje i naprawy po gwarancji. Obsługujemy sprzęt wszystkich marek dostępnych na rynku.</p>
+      </article>
+      <article class="usluga">
+        <div class="fot"><img src="img/g4-600.webp" srcset="img/g4-600.webp 600w, img/g4-1200.webp 1200w" sizes="(max-width:600px) 92vw, (max-width:1100px) 45vw, 290px" width="600" height="450" loading="lazy" alt="Silnik Briggs &amp; Stratton Intek w traktorku"></div>
+        <h3>Naprawa silników</h3>
+        <p>Diagnoza i naprawa silników spalinowych w traktorkach i kosiarkach.</p>
+        <p class="marki"><b>Briggs, Kohler, Kawasaki, Honda, Tecumseh, Loncin</b> i inne</p>
+      </article>
+      <article class="usluga">
+        <div class="fot"><img src="img/g3-600.webp" srcset="img/g3-600.webp 600w, img/g3-1200.webp 1200w" sizes="(max-width:600px) 92vw, (max-width:1100px) 45vw, 290px" width="600" height="450" loading="lazy" alt="Traktorek ogrodowy w kolorze bordowym"></div>
+        <h3>Regeneracja skrzyń</h3>
+        <p>Regenerujemy skrzynie manualne i hydrostatyczne.</p>
+        <p class="marki"><b>Tuff Torq, Hydro-Gear, Tecumseh</b></p>
+      </article>
+      <article class="usluga">
+        <div class="fot"><img src="img/g7-600.webp" srcset="img/g7-600.webp 600w, img/g7-1200.webp 1200w" sizes="(max-width:600px) 92vw, (max-width:1100px) 45vw, 290px" width="600" height="450" loading="lazy" alt="Czarny traktorek McCulloch z kosiskiem"></div>
+        <h3>Odnawianie kosisk</h3>
+        <p>Spawamy, wymieniamy łożyska, rolki i paski, konserwujemy oraz malujemy proszkowo.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="odbior" id="odbior">
+  <div class="wrap">
+    <figure><img src="img/odbior-800.webp" srcset="img/odbior-800.webp 800w, img/odbior-1280.webp 1280w" sizes="(max-width:940px) 92vw, 640px" width="1280" height="842" loading="lazy" alt="Traktorek wjeżdżający po najeździe do samochodu serwisowego"></figure>
+    <div>
+      <h2>Odbieramy sprzęt od klienta</h2>
+      <p class="lead">Nie trzeba szukać przyczepy ani lawety. Przyjedziemy po traktorek lub kosiarkę i zabierzemy sprzęt do warsztatu w Jaśle.</p>
+      <p class="lead">Obsługujemy województwo podkarpackie i małopolskie, w promieniu 70 km od Jasła, m.in. powiaty:</p>
+      <ul class="powiaty">
+        <li>jasielski</li><li>krośnieński</li><li>dębicki</li><li>strzyżowski</li><li>kolbuszowski</li><li>bieszczadzki</li>
+      </ul>
+      <a class="btn btn-karmin" href="#kontakt">Zgłoś sprzęt do odbioru</a>
+    </div>
+  </div>
+</section>
+
+<section class="jak" id="jak">
+  <div class="obrecz" aria-hidden="true"></div>
+  <div class="wrap">
+    <h2>Jak pracujemy</h2>
+    <p class="lead">Najpierw rozpoznajemy usterkę i proponujemy najlepsze rozwiązanie. Działamy sprawnie i terminowo, żeby ograniczyć przestój Twojego sprzętu do minimum.</p>
+    <div class="jak-kol">
+      <div>
+        <h3>Od diagnozy do testu</h3>
+        <p>Po rozpoznaniu usterki mówimy, co trzeba zrobić. Po naprawie sprawdzamy, jak sprzęt pracuje, zanim wróci do właściciela.</p>
+      </div>
+      <div>
+        <h3>Dlaczego my</h3>
+        <ul class="dlaczego">
+          <li>10 lat doświadczenia w jednej specjalizacji</li>
+          <li>szybkie terminy, szczególnie w sezonie koszenia</li>
+          <li>kompleksowo: od diagnozy, przez naprawę, po testy działania</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="serwisanci">
+  <div class="wrap">
+    <h2>Serwisanci</h2>
+    <p class="lead">Nasz zespół tworzą doświadczeni serwisanci, którzy od lat zajmują się naprawą, serwisem i konserwacją traktorków oraz kosiarek. Każdy ma swoją specjalizację.</p>
+    <div class="zespol">
+      <div class="osoba"><img src="img/serwisant1-250.webp" width="250" height="312" loading="lazy" alt="Sebastian, serwisant"><h3>Sebastian</h3><p><b>Silniki spalinowe</b></p></div>
+      <div class="osoba"><img src="img/serwisant2-249.webp" width="249" height="311" loading="lazy" alt="Andrzej, serwisant"><h3>Andrzej</h3><p><b>Skrzynie manualne</b></p></div>
+      <div class="osoba"><img src="img/serwisant3-250.webp" width="250" height="312" loading="lazy" alt="Łukasz, serwisant"><h3>Łukasz</h3><p><b>Skrzynie hydrostatyczne</b></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="galeria" id="galeria">
+  <div class="wrap gal-gora">
+    <div>
+      <h2>Galeria</h2>
+      <p class="lead">Traktorki z naszego warsztatu. Przesuń palcem lub myszą.</p>
+    </div>
+    <div class="strzalki"><button type="button" id="wstecz" aria-label="Poprzednie zdjęcie">&#8592;</button><button type="button" id="dalej" aria-label="Następne zdjęcie">&#8594;</button></div>
+  </div>
+  <div class="tasma" id="tasma">
+    <figure><img src="img/g1-600.webp" srcset="img/g1-600.webp 600w, img/g1-1200.webp 1200w" sizes="(max-width:720px) 78vw, 560px" width="600" height="450" loading="lazy" alt="Czerwony traktorek ogrodowy z koszem na trawniku"></figure>
+    <figure><img src="img/g9-600.webp" srcset="img/g9-600.webp 600w, img/g9-1200.webp 1200w" sizes="(max-width:720px) 78vw, 560px" width="600" height="450" loading="lazy" alt="Czerwony traktorek MTD przed domem"></figure>
+    <figure><img src="img/g2-600.webp" srcset="img/g2-600.webp 600w, img/g2-1200.webp 1200w" sizes="(max-width:720px) 78vw, 560px" width="600" height="450" loading="lazy" alt="Zielony traktorek ogrodowy"></figure>
+    <figure><img src="img/g8-600.webp" srcset="img/g8-600.webp 600w, img/g8-1200.webp 1200w" sizes="(max-width:720px) 78vw, 560px" width="600" height="450" loading="lazy" alt="Pomarańczowy traktorek Husqvarna"></figure>
+    <figure><img src="img/g6-600.webp" srcset="img/g6-600.webp 600w, img/g6-1200.webp 1200w" sizes="(max-width:720px) 78vw, 560px" width="600" height="450" loading="lazy" alt="Niebieski traktorek ogrodowy"></figure>
+    <figure><img src="img/g4-600.webp" srcset="img/g4-600.webp 600w, img/g4-1200.webp 1200w" sizes="(max-width:720px) 78vw, 560px" width="600" height="450" loading="lazy" alt="Silnik Briggs &amp; Stratton Intek 8240"></figure>
+    <figure><img src="img/g3-600.webp" srcset="img/g3-600.webp 600w, img/g3-1200.webp 1200w" sizes="(max-width:720px) 78vw, 560px" width="600" height="450" loading="lazy" alt="Bordowy traktorek ogrodowy"></figure>
+    <figure><img src="img/g7-600.webp" srcset="img/g7-600.webp 600w, img/g7-1200.webp 1200w" sizes="(max-width:720px) 78vw, 560px" width="600" height="450" loading="lazy" alt="Czarny traktorek McCulloch"></figure>
+    <figure><img src="img/g5-600.webp" srcset="img/g5-600.webp 600w, img/g5-1200.webp 1200w" sizes="(max-width:720px) 78vw, 560px" width="600" height="450" loading="lazy" alt="Czerwony traktorek ogrodowy z koszem"></figure>
+  </div>
+</section>
+
+<section class="kontakt" id="kontakt">
+  <div class="wrap">
+    <div>
+      <h2>Kontakt</h2>
+      <p class="lead">Zadzwoń albo wyślij zdjęcie uszkodzonego sprzętu. Oddzwonimy i umówimy termin naprawy lub odbioru.</p>
+      <dl class="dane">
+        <div><dt>Telefon</dt><dd><a class="duzy" href="tel:+48503198307">503 198 307</a></dd></div>
+        <div><dt>E-mail</dt><dd><a href="mailto:serwistraktorkow@gmail.com">serwistraktorkow@gmail.com</a></dd></div>
+        <div><dt>Adres warsztatu</dt><dd>ul. Wojska Polskiego 13a, 38-200 Jasło</dd></div>
+        <div><dt>Godziny</dt><dd>poniedziałek - piątek 9:00 - 19:00<br>sobota 9:00 - 16:00</dd></div>
+      </dl>
+      <div class="mapa" id="mapa" data-src="https://maps.google.com/maps?q=Wojska%20Polskiego%2013a%2C%2038-200%20Jas%C5%82o&amp;z=15&amp;output=embed">Mapa dojazdu</div>
+    </div>
+    <form id="formularz" novalidate>
+      <h3>Umów termin naprawy</h3>
+      <p class="info">Opisz usterkę, a jeśli możesz, dołącz zdjęcie sprzętu.</p>
+      <div class="pole"><label for="f-imie">Imię</label><input id="f-imie" name="imie" autocomplete="given-name" required></div>
+      <div class="pole"><label for="f-tel">Numer telefonu</label><input id="f-tel" name="telefon" type="tel" autocomplete="tel" inputmode="tel" required></div>
+      <div class="pole"><label for="f-zdj">Zdjęcie uszkodzonego sprzętu</label><input id="f-zdj" name="zdjecie" type="file" accept="image/*"></div>
+      <div class="pole"><label for="f-opis">Opis usterki</label><textarea id="f-opis" name="opis" placeholder="Np. marka i model, co się dzieje, czy potrzebny odbiór"></textarea></div>
+      <button class="btn btn-karmin" type="submit">Wyślij zgłoszenie</button>
+      <p class="komunikat" id="komunikat" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="stopka">
+  <div class="wrap">
+    <div>
+      <p><b>Naprawa Traktorków</b></p>
+      <p>Serwis traktorków ogrodowych i kosiarek<br>ul. Wojska Polskiego 13a, 38-200 Jasło</p>
+    </div>
+    <div>
+      <p><a href="tel:+48503198307">tel. 503 198 307</a></p>
+      <p><a href="mailto:serwistraktorkow@gmail.com">serwistraktorkow@gmail.com</a></p>
+      <p><a href="https://www.facebook.com/profile.php?id=100095392813419" rel="noopener">Facebook</a></p>
+    </div>
+    <div>
+      <p>pn - pt 9:00 - 19:00</p>
+      <p>sob 9:00 - 16:00</p>
+    </div>
+    <div class="dol">
+      <span>&copy; 2026 Naprawa Traktorków</span>
+      <a class="wylinka-badge" href="https://wylinka.pl/?utm_source=naprawatraktorkow.pl&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a>
+    </div>
+  </div>
+</footer>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"AutoRepair","name":"Naprawa Traktorków","description":"Naprawa traktorków ogrodowych i kosiarek: silniki, skrzynie manualne i hydrostatyczne, kosiska. Odbiór sprzętu od klienta.","telephone":"+48503198307","email":"serwistraktorkow@gmail.com","image":"img/hero-1600.webp","logo":"ikona-192.png","address":{"@type":"PostalAddress","streetAddress":"ul. Wojska Polskiego 13a","postalCode":"38-200","addressLocality":"Jasło","addressCountry":"PL"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"19:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:00","closes":"16:00"}],"areaServed":["Jasło","powiat jasielski","powiat krośnieński","powiat dębicki","powiat strzyżowski"]}</script>
+<script>
+(function(){
+  var top=document.getElementById('top'),burger=document.getElementById('burger');
+  function przewin(){top.classList.toggle('jasny',window.scrollY>40)}
+  przewin();window.addEventListener('scroll',przewin,{passive:true});
+  burger.addEventListener('click',function(){var o=top.classList.toggle('otwarte');burger.setAttribute('aria-expanded',o)});
+  document.querySelectorAll('.menu a').forEach(function(a){a.addEventListener('click',function(){top.classList.remove('otwarte');burger.setAttribute('aria-expanded','false')})});
+
+  var t=document.getElementById('tasma');
+  function krok(){var f=t.querySelector('figure');return f?f.getBoundingClientRect().width+18:400}
+  document.getElementById('dalej').addEventListener('click',function(){t.scrollBy({left:krok(),behavior:'smooth'})});
+  document.getElementById('wstecz').addEventListener('click',function(){t.scrollBy({left:-krok(),behavior:'smooth'})});
+  var x0=0,s0=0,ciag=false;
+  t.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse')return;ciag=true;x0=e.clientX;s0=t.scrollLeft;t.classList.add('ciagnie');t.setPointerCapture(e.pointerId)});
+  t.addEventListener('pointermove',function(e){if(ciag)t.scrollLeft=s0-(e.clientX-x0)});
+  function stop(){if(!ciag)return;ciag=false;t.classList.remove('ciagnie')}
+  t.addEventListener('pointerup',stop);t.addEventListener('pointercancel',stop);
+
+  var m=document.getElementById('mapa');
+  if('IntersectionObserver' in window){new IntersectionObserver(function(w,o){if(w[0].isIntersecting){o.disconnect();var f=document.createElement('iframe');f.src=m.dataset.src;f.title='Mapa dojazdu: ul. Wojska Polskiego 13a, Jasło';f.loading='lazy';f.referrerPolicy='no-referrer-when-downgrade';m.textContent='';m.appendChild(f)}},{rootMargin:'300px'}).observe(m)}
+
+  document.getElementById('formularz').addEventListener('submit',function(e){e.preventDefault();document.getElementById('komunikat').textContent='To podgląd strony, formularz zacznie wysyłać zgłoszenia na serwistraktorkow@gmail.com po uruchomieniu strony.'});
+})();
+</script>
+</body>
+</html>
