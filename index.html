@@ -225,7 +225,7 @@ form .btn{width:100%}
 
 <header class="top" id="top">
   <div class="wrap">
-    <a class="marka" href="#" aria-label="Naprawa Traktorków - strona główna">
+    <a class="marka" href="#">
       <img src="img/logo-96.webp" width="48" height="48" alt="Logo Naprawa Traktorków">
       <span><b>Naprawa Traktorków</b><span>Jasło i okolice</span></span>
     </a>
@@ -414,7 +414,7 @@ form .btn{width:100%}
 (function(){
   var top=document.getElementById('top'),burger=document.getElementById('burger');
   function przewin(){top.classList.toggle('jasny',window.scrollY>40)}
-  przewin();window.addEventListener('scroll',przewin,{passive:true});
+  requestAnimationFrame(przewin);window.addEventListener('scroll',przewin,{passive:true});
   burger.addEventListener('click',function(){var o=top.classList.toggle('otwarte');burger.setAttribute('aria-expanded',o)});
   document.querySelectorAll('.menu a').forEach(function(a){a.addEventListener('click',function(){top.classList.remove('otwarte');burger.setAttribute('aria-expanded','false')})});
 
